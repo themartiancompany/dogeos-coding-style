@@ -229,6 +229,10 @@ that great, so I strongly suggest reading this
 `play-movie-segment` program code on a good
 programming text editor such as Vim.
 
+I recommend you to always include a complete
+copyright header to your files.
+
+
 ```bash
 #!/usr/bin/env bash
 
