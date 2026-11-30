@@ -249,9 +249,9 @@ _requirements() {
   _mediaclip="$(
     command \
       -v \
-      "medialength" || \
+      "mediaclip" || \
     true)"
-  if [[ "${_medialength}" == "" ]]; then
+  if [[ "${_mediaclip}" == "" ]]; then
     _msg=(
       "Install the program"
       "'mediaclip' from the"
